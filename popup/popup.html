@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Page Lens</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <h1>Page Lens</h1>
+    <div id="status" class="status"></div>
+
+    <div id="statsBlock" class="block">
+      <h2>Статистика страницы</h2>
+      <div id="stats"></div>
+      <div class="controls">
+        <button id="toggleWidget">Показать / Скрыть виджет</button>
+        <label
+          ><input type="checkbox" id="cbHeadings" /> Подсветить заголовки</label
+        >
+        <label
+          ><input type="checkbox" id="cbNoAlt" /> Подсветить img без alt</label
+        >
+      </div>
+    </div>
+
+    <div class="block">
+      <h2>Заметки по доменам</h2>
+      <ul id="notesList" class="notes-list"></ul>
+    </div>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
